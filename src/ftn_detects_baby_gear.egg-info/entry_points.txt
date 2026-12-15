@@ -1,0 +1,2 @@
+[console_scripts]
+ftn_detects_baby_gear = ftn_detects_baby_gear.cli:main

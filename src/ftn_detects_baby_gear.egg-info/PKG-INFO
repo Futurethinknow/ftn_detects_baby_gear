@@ -1,0 +1,29 @@
+Metadata-Version: 2.4
+Name: ftn-detects-baby-gear
+Version: 0.1.0
+Summary: FTNbaby gear detection pipeline: Qwen3-VL items, SAM3 cutouts, Qwen3-VL attributes, dual colour extraction and Qwen spatial colour validation
+Requires-Python: >=3.12
+Requires-Dist: torch>=2.10
+Requires-Dist: torchvision>=0.25
+Requires-Dist: transformers>=4.57
+Requires-Dist: accelerate
+Requires-Dist: qwen-vl-utils>=0.0.14
+Requires-Dist: safetensors
+Requires-Dist: sentencepiece>=0.1.99
+Requires-Dist: Pillow>=10.0
+Requires-Dist: numpy>=1.24
+Requires-Dist: pandas>=2.0
+Requires-Dist: tqdm>=4.60
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: opencv-python-headless>=4.8
+Requires-Dist: colorspacious>=1.1
+Requires-Dist: colour-science==0.4.6
+Requires-Dist: scipy>=1.10
+Requires-Dist: scikit-learn>=1.3
+Requires-Dist: pillow-avif-plugin; python_version < "3.14"
+Requires-Dist: psycopg2-binary>=2.9
+Requires-Dist: boto3>=1.28
+Requires-Dist: xgrammar
+Provides-Extra: dev
+Requires-Dist: pyflakes; extra == "dev"
+Requires-Dist: pytest; extra == "dev"

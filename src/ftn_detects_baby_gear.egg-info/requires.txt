@@ -1,0 +1,27 @@
+torch>=2.10
+torchvision>=0.25
+transformers>=4.57
+accelerate
+qwen-vl-utils>=0.0.14
+safetensors
+sentencepiece>=0.1.99
+Pillow>=10.0
+numpy>=1.24
+pandas>=2.0
+tqdm>=4.60
+python-dotenv>=1.0
+opencv-python-headless>=4.8
+colorspacious>=1.1
+colour-science==0.4.6
+scipy>=1.10
+scikit-learn>=1.3
+psycopg2-binary>=2.9
+boto3>=1.28
+xgrammar
+
+[:python_version < "3.14"]
+pillow-avif-plugin
+
+[dev]
+pyflakes
+pytest
